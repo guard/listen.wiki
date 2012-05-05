@@ -1,4 +1,4 @@
-Listen uses inotify by default on Linux to watch directories. It's not uncommon to encounter a system limit on the number of files you can monitor. For example, Ubuntu Lucid's (64bit) inotify limit is set to 8192.
+Listen uses inotify by default on Linux to monitor directories for changes. It's not uncommon to encounter a system limit on the number of files you can monitor. For example, Ubuntu Lucid's (64bit) inotify limit is set to 8192.
 
 You can get your current inotify file watch limit by executing:
 
@@ -6,7 +6,7 @@ You can get your current inotify file watch limit by executing:
 $ cat /proc/sys/fs/inotify/max_user_watches
 ```
 
-When this limit is not enough to watch all files inside a directory, the limit must be increased for Listen to work properly. 
+When this limit is not enough to monitor all files inside a directory, the limit must be increased for Listen to work properly. 
 
 You can set a new limit temporary with:
 
