@@ -1,3 +1,13 @@
+If you are not interested in the technical details and only want to get Listen to work, please copy the following command: 
+
+```bash
+sudo sysctl fs.inotify.max_user_watches=524288 && sudo sysctl -p
+```
+
+Then paste it in your terminal and press on enter to run it. 
+
+## The technical details 
+
 Listen uses inotify by default on Linux to monitor directories for changes. It's not uncommon to encounter a system limit on the number of files you can monitor. For example, Ubuntu Lucid's (64bit) inotify limit is set to 8192.
 
 You can get your current inotify file watch limit by executing:
