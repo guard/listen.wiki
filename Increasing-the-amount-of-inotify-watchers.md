@@ -1,7 +1,7 @@
 If you are not interested in the technical details and only want to get Listen to work, please copy the following command: 
 
 ```bash
-sudo sysctl fs.inotify.max_user_watches=524288 && sudo sysctl -p
+echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
 ```
 
 Then paste it in your terminal and press on enter to run it. 
