@@ -1,8 +1,8 @@
-# If you're in a hurry ...
+### If you're in a hurry ...
 
 Try Polling mode first (see `:force_polling` option), because it works very differently than the default, optimized modes. If Polling is too slow, make sure you're watching only relevant directories and using ignore rules to speed things up (works only in Polling).
 
-# If Polling mode still doesn't help you ...
+### If Polling mode still doesn't help you ...
 
 1) if you aren't getting any events, try on a new non-Dropbox, folder try copying files into that folder to trigger events, check our ignore rules, try saving files from different editors (really!), try without symlinks, etc. (see TROUBLESHOOTING below for more ideas)
 
@@ -26,7 +26,7 @@ or more specifically:
 gem 'listen', '~> 2.7.11'
 ```
 
-# Debugging the issue yourself first ...
+### Debugging the issue yourself first ...
 
 Set the environment variable `LISTEN_GEM_DEBUGGING` to "1" or "2", e.g.
 ```bash
@@ -47,7 +47,7 @@ C:> set LISTEN_GEM_DEBUGGING=1
 C:> listen -v
 ```
 
-# If that doesn't say what's wrong ...
+### If that doesn't say what's wrong ...
 
 Output from using  (debug mode) is often *crucial* to quickly diagnosing and fixing issues.
 
