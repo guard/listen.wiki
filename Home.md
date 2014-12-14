@@ -1,3 +1,16 @@
-Welcome to the listen wiki!
+Welcome to the Listen wiki!
 
-- [Increasing the amount of inotify watchers](https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers)
+**Installation**
+* [[Windows]]
+* [[Mac OSX]]
+
+**Issues and Troubleshooting**
+* [[Quickfixes, known issues and workarounds]]
+* [[Troubleshooting]]
+
+**Errors**
+* [[Duplicate directory errors]]
+* [[Increasing the amount of inotify watchers]]
+
+**Tips and Techniques**
+* [[Tips and Techniques]]
