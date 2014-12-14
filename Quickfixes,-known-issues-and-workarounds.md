@@ -4,15 +4,15 @@ Try Polling mode first (see `:force_polling` option), because it works very diff
 
 ### If Polling mode still doesn't help you ...
 
-1) if you aren't getting any events, try on a new non-Dropbox, folder try copying files into that folder to trigger events, check our ignore rules, try saving files from different editors (really!), try without symlinks, etc. (see TROUBLESHOOTING below for more ideas)
+1. if you aren't getting any events, try on a new non-Dropbox, folder try copying files into that folder to trigger events, check our ignore rules, try saving files from different editors (really!), try without symlinks, etc. (see TROUBLESHOOTING below for more ideas)
 
-2) if you're getting too many events, try increasing the `:wait_for_delay` option to "pack" events together in less frequent batches
+2. if you're getting too many events, try increasing the `:wait_for_delay` option to "pack" events together in less frequent batches
 
-3) if the events aren't consistent, try better ignore rules, play with the `:wait_for_delay` and `:latency` options
+3. if the events aren't consistent, try better ignore rules, play with the `:wait_for_delay` and `:latency` options
 
-4) if an upgrade broke, checkout the release notes (which are often very, very short): https://github.com/guard/listen/releases
+4. if an upgrade broke, checkout the release notes (which are often very, very short): https://github.com/guard/listen/releases
 
-5) check through the current open issues - there shouldn't be too many, next, search through closed issues to get a sense of what could be wrong or what to report
+5. check through the current open issues - there shouldn't be too many, next, search through closed issues to get a sense of what could be wrong or what to report
 
 You can also checkout various versions of listen to compare, e.g. in your Gemfile:
 
