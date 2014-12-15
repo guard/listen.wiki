@@ -1,16 +1,20 @@
 Welcome to the Listen wiki!
 
-**Installation**
+#### Installation
+
 * [[Windows]]
 * [[Mac OSX]]
 
-**Issues and Troubleshooting**
+#### Issues and Troubleshooting
+
 * [[Quickfixes, known issues and workarounds]]
 * [[Troubleshooting]]
 
-**Errors**
+#### Errors
+
 * [[Duplicate directory errors]]
 * [[Increasing the amount of inotify watchers]]
 
-**Tips and Techniques**
+#### Tips and Techniques
+
 * [[Tips and Techniques]]
