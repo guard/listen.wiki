@@ -1,8 +1,12 @@
+**Installation**
+
+* [[Windows]]
+* [[Mac OSX]]
+* [[Getting the polling fallback message?]]
+
 **Issues and Troubleshooting**
 
 * [[Troubleshooting]]
-* [[Windows]]
-* [[Mac OSX]]
 * [[Quickfixes, known issues and workarounds]]
 
 **Errors**
