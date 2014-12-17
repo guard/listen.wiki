@@ -11,6 +11,6 @@ This means the Listen gem can’t find an optimized adapter. Typically this is c
 Possible solutions:
 
 1. Use the `:force_polling` option when initializing the listener.
-1. Windows users: [Install the WDM gem](https://github.com/Maher4Ever/wdm#installation) ([see above](#on-windows)).
+1. Windows users: [Install the WDM gem](https://github.com/Maher4Ever/wdm#installation).
 1. Upgrade Ruby (use [RubyInstaller](http://rubyinstaller.org/) for Windows or [RVM](https://rvm.io/)/[rbenv](http://rbenv.org/) for Mac) and [RubyGems](https://rubygems.org/pages/download).
 1. Run your apps using [Bundler](http://bundler.io/#getting-started).
