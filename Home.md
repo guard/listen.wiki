@@ -1,5 +1,3 @@
-Welcome to the Listen wiki!
-
 #### Installation
 
 * [[Windows]]
