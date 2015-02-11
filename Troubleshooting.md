@@ -101,6 +101,7 @@ Here are common issues grouped by area in which they occur:
   * see the [Performance](https://github.com/guard/listen/blob/master/README.md#Performance) section in the README
 
 3. Filesystem
+  * Case sensitivity problems (e.g. on MacOS: http://feedback.livereload.com/knowledgebase/articles/86239)
   * VM shared folders and network folders (NFS, Samba, SSHFS) don't work with optimized backends (workaround: polling, [TCP mode](https://github.com/guard/listen/blob/master/README.md#forwarding-file-events-over-tcp), Vagrant's rsync-auto mode, rsync/unison)
   * FAT/HFS timestamps have 1-second precision, which can cause polling and rb-fsevent to be very slow on large files (try `LISTEN_GEM_DISABLE_HASHING` variable)
   * virtual filesystems may not implement event monitoring
