@@ -1,8 +1,18 @@
-If you are not interested in the technical details and only want to get Listen to work, please copy the following command: 
+If you are not interested in the technical details and only want to get Listen to work:
+
+- If you are running Debian, RedHat, or another similar Linux distribution, run the following in a terminal:
 
 ```bash
 echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p
 ```
+
+- If you are running ArchLinux, run the following command instead (see [here][] for why):
+
+```bash
+echo fs.inotify.max_user_watches=524288 | sudo tee /etc/sysctl.d/40-max-user-watches.conf && sudo sysctl -p
+```
+
+[here]: https://www.archlinux.org/news/deprecation-of-etcsysctlconf/
 
 Then paste it in your terminal and press on enter to run it. 
 
