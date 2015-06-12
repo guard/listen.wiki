@@ -9,7 +9,7 @@ echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo s
 - If you are running ArchLinux, run the following command instead (see [here][] for why):
 
 ```bash
-echo fs.inotify.max_user_watches=524288 | sudo tee /etc/sysctl.d/40-max-user-watches.conf && sudo sysctl -p
+echo fs.inotify.max_user_watches=524288 | sudo tee /etc/sysctl.d/40-max-user-watches.conf && sudo sysctl --system
 ```
 
 [here]: https://www.archlinux.org/news/deprecation-of-etcsysctlconf/
