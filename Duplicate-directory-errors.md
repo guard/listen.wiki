@@ -22,7 +22,7 @@ makes no sense technically - and although it's "convenient" to expect Listen to
 
 ### Recommended / best solution
 
-Since it's makes no sense technically to watch the same physical directory,
+Since it makes no sense technically to watch the same physical directory,
 watch only the directories you care about (e.g.  either symlinked folders
 or folders with the real directories, but not both).
 
@@ -52,7 +52,7 @@ If 2.8 fixes issues which 2.7 doesn't have, please open an issue mentioning "bac
 
 ### Other workarounds
 
-If possible, you can reorganize your project to side step the error.
+If possible, you can reorganize your project to side-step the error.
 
 Here are a few tricks you could consider:
 
@@ -81,8 +81,8 @@ Also, as the sole current maintainer, I work on Linux exclusively, so I'd
 appreciate any extra effort and information if you have issues on OSX or
 Windows.
 
-There are lots of ideas on how to make listen "better", except all of time are
-potentially MASSIVE time sinks.
+There are lots of ideas on how to make listen "better", except all of them are
+potentially MASSIVE time-sinks.
 
 
 ### "I want to help"
