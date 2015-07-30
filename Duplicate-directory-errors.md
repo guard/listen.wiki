@@ -29,7 +29,7 @@ or folders with the real directories, but not both).
 NOTE: If you are using Listen through some other application (like Guard,
 Compass, Jekyll, Vagrant), check the documentation on selecting watched
 directories (e.g. Guard has a `-w` option, Compass allows you to specify
-multiple input/output directories, etc.). File an issue in those projects if
+multiple input/output directories, rerun has `-d`, etc.). File an issue in those projects if
 necessary.
 
 IMPORTANT: Listen's `:ignore` and `:ignore!` options DO NOT HELP here (see:
