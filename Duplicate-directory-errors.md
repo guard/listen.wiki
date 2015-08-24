@@ -31,7 +31,7 @@ For these reasons, the correct solution may be difficult to implement, for examp
 
 ## Other ways to workaround the error
 
-If you're sure that the project configuration will not cause problems with your project, other workarounds might help:
+If you're sure that your project's structure is not causing problems and you just want the error to go away, these workarounds might help:
 
 ### Downgrade 
 
