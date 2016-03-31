@@ -85,7 +85,9 @@ Here are common issues grouped by area in which they occur:
 
 1. System/OS
   * [Update your Dropbox client](http://www.dropbox.com/downloading), if you have Dropbox installed.
-  * old MacOS (< 10.6)
+  * old Mac OS version:
+    * older than 10.6: probably just use polling
+    * 10.6 to 10.8: rb-fsevent uses a precompiled binary and since v0.9.6 this hasn't supported OS X below 10.9. The easiest fix is to use `gem 'rb-fsevent', '0.9.4'`. Alternatively, you can cd into the installed gem's ext directory and recompile the binary (`MACOSX_DEPLOYMENT_TARGET="10.7" rake replace_exe`—see https://github.com/thibaudgg/rb-fsevent#re-compilation).
   * certain old versions of Ruby (try a newer Ruby on Windows for `wdm` and TCP mode to work)
   * system limits
     * threads for Celluloid (e.g. Virtual Machine CPU/RAM limitations)
