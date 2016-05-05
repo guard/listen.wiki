@@ -38,6 +38,8 @@ So the solution again is to upgrade Ruby. Anything else is a waste of time. (Unl
 
 ## Myth 3: that failing CI/Travis builds means SemVer rules were violated
 
+(First, if you're even attempting to install Listen on Travis without actually listening for files during the Travis build or tests, you probably simply want Bundler to install gems on Travis with the `--without=development` options. That's because things like Listen, Guard, Pry, Spring, RuboCop, etc. likely aren't needed on CI/Travis).
+
 Reality: builds have multiple steps, like installing build dependencies, configuring (for extensions) and building/testing. SemVer is only about public API and documentation (which is part of the API). SemVer does not say that build dependencies and API are the same thing. Ruby 2.2.X is a build dependency and a runtime dependency for Listen. 
 
 So using newer versions of Listen on Travis builds for obsolete Rubies is just fooling around and pretending that the goal of SemVer is to always keep builds green and hold people accountable when they're not.
