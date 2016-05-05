@@ -72,6 +72,36 @@ The issue however is not to add the costs of support to a Ruby that isn't actual
 
 The goal is not to "support Travis builds" but to support users and remove friction to contributions (which is where all the bugfixing and "support" comes from, anyway).
 
+## Myth 5: supporting older versions of Ruby is a reasonable request.
+
+Reality: it's a very tall order. Especially for a complex project with no external funding. 
+
+Currently, Listen has 11 "API versions" out there that users can lock to. This means anything from `Listen ~> 1.0` to `Listen `~> 3.1`. Yes, there are 11 released gem versions with different API versions.
+
+This means that if Listen maintainers committed to making security releases available for every possible Listen version "in use", it would mean making 11 Listen releases with every security fix.
+
+And that's not even "support", that's just security patches. For "support", versions would have to be tested. Across all Rubies, this would mean 11 x 33 hours = 363 hours of Travis builds running for every bugfix. Of course, that's assuming the bug affects all Listen versions and that it even can be backported.
+
+This leaves 2 options: either lie to users that their Ruby/Listen combination is supported ... or tell them it isn't until it can be proved that it works without issues. I chose the latter, because there's at least a dialog, even if people are "angry" that "something stopped working". 
+
+## Myth 6: preventing the installation of Listen on Ruby < 2.2 has a serious impact on users
+
+Reality: It doesn't. If it does, it's a special situation (which needs to be reported in detail!) and something else needs to be changed. And the fix definitely won't be "allowing Listen to install on other Rubies". On a specific version of Ruby - maybe. But on "earlier Rubies" is completely unnecessary.
+
+The error is self explanatory: you need Ruby >= 2.2.3 to install Listen >= 3.1. If they don't know how to deal with that problem, they need a tool to install a supported version of Listen. Or, Listen can simply be bundled with the given tool using Listen. Or, if the tool has to work on an earlier version of Ruby, it should lock to Listen's patch version number, e.g. `~> 3.0.5`.
+
+The failure in installation actually means a projects dependencies are too relaxed. If upgrading Ruby is not possible in a given situation, all of the project's dependencies should be lock to accept only patch-level updates. (Otherwise it's almost setting things up to break very soon - no matter which library).
+
+At some point, any library can "drop" support for an old Ruby version and bump the minor version number (which is correct according to SemVer). This means if you're project requires `foo` at `~> 2.1` and `2.2` drops support for Ruby 1.9.3 with just a note in the README (instead of "breakage" like Listen does), the project will crash during usage or on a production server.
+
+Also, this kind of problem can be completely handled by e.g. a future version of RubyGems or Bundler, so this "breakage" can be automatically avoided. Meanwhile, there's no tool that will reliably detect accidentally using Ruby 2.2 features on Ruby 2.1.
+
+The most important fact here: any issue "installing Listen" here can be resolved elegantly by maintainers and/or users themselves - without any code change in Listen.
+
+The reason everyone is "surprised" is that maintainers often generally allow installing unsupported gem/Ruby combinations. Listen is too popular and too complex to debug to allow such "mistakes".
+
+And so far, there hasn't been a single use case of anything going wrong on a production system. And not a single backport request was made - likely because none are even necessary.
+
 # Solutions
 
 ## Upgrade Ruby
