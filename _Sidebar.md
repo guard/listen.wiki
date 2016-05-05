@@ -6,6 +6,7 @@
 **Issues and Troubleshooting**
 * [[Troubleshooting]]
 * [[Quickfixes, known issues and workarounds]]
+* [[Support for older versions of Ruby]]
 
 **Errors**
 * [[Duplicate directory errors]]
