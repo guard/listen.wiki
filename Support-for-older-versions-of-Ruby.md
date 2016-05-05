@@ -78,6 +78,8 @@ The goal is not to "support Travis builds" but to support users and remove frict
 
 Upgrade MRI Ruby to at least 2.2.5 (to avoid known bugs) or at least 2.2.4 (to avoid vulnerabilities). JRuby 9.0.5.0 (2.2.3) is recommended due to frequent fixes for inconsistencies with Ruby.
 
+If your Linux distribution doesn't come with such a version installed, look for custom sources. E.g. For Ubuntu, you might want to use this PPA: sudo apt-add-repository ppa:brightbox/ruby-ng and sudo apt-get install ruby2.2 (which currently will give you 2.2.4).
+
 If you don't have control to upgrade an existing installation, you can install Ruby as a user using RVM or rbenv. Nag hosting providers and package maintainers to upgrade their versions of Ruby. Nag distro package maintainers to drop support for officially outdated Rubies.
 
 ## Lock to a specific patch-level of Listen
