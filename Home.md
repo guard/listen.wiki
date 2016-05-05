@@ -8,6 +8,7 @@
 
 * [[Quickfixes, known issues and workarounds]]
 * [[Troubleshooting]]
+* [[Support for older versions of Ruby]]
 
 #### Errors
 
