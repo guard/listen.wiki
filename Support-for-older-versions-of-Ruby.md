@@ -16,7 +16,7 @@ If that's not what you can or want to do, read on.
 
 ## Myth 1: that Ruby < 2.2 is "still officially supported"
 
-Reality: support means fixing bugs. So fixing only security issues is not enough to consider "support". And at the time of writing, the only supported (and not just "maintained") version of Ruby is: 2.2.
+Reality: support means fixing bugs. So fixing only security issues is not enough to consider it "support". And at the time of writing, the only supported (and not just "maintained") version of Ruby is: 2.2.
 
 Officially upgrading to Ruby 2.2 or 2.3 is recommended. Not following the recommendations of the Ruby Core team seems "arrogant" or it's a serious business issue.
 
