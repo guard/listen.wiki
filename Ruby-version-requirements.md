@@ -20,6 +20,9 @@ e.g. in your `Gemfile`:
 (**NOTE: I haven't tested this. Update this wiki page if it's wrong **)
 
 ```ruby
-ruby ENV['TRAVIS_RUBY_VERSION']
+if ENV['CI']
+  ruby RUBY_VERSION
+else
+  ruby IO.read('.ruby-version') rescue RUBY_VERSION
+end
 ```
-
