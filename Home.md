@@ -5,7 +5,7 @@
 * [[Getting the polling fallback message?]]
 
 #### Issues and Troubleshooting
-
+* [[Ruby version requirements]]
 * [[Quickfixes, known issues and workarounds]]
 * [[Troubleshooting]]
 * [[Support for older versions of Ruby]]
