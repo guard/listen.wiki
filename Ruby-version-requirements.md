@@ -17,13 +17,13 @@ On e.g. Travis, you may want to get the `Gemfile` to set the `ruby` to the curre
 
 e.g. in your `Gemfile`:
 
-(**NOTE: I haven't tested this. Update this wiki page if it's wrong **)
+(**NOTE: I haven't tested this. Update this wiki page if it's wrong.**)
 
 ```ruby
 if ENV['CI']
   ruby RUBY_VERSION
 else
   # TODO: read from the gemspec somehow? (Apparently Bundler will do that in Bundler 2.x)
-  ruby IO.read('.ruby-version') rescue RUBY_VERSION
+  ruby File.read('.ruby-version') rescue RUBY_VERSION
 end
 ```
