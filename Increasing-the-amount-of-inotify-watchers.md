@@ -47,4 +47,4 @@ You may also need to pay attention to the values of `max_queued_events` and `max
 ## More info
 
 * Manual of [inotify(7)](http://linux.die.net/man/7/inotify)
-* Blog post: [limit of inotify](http://blog.sorah.jp/2012/01/24/inotify-limitation)
+* Blog post: [limit of inotify (archive.org)](https://web.archive.org/web/20161106193425/http://blog.sorah.jp/2012/01/24/inotify-limitation)
