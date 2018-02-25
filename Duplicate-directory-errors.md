@@ -25,7 +25,7 @@ Unfortunately, this 'correct' solution is often constrained by several limitatio
 
 1. Listen automatically recursively watches directories ([#111](https://github.com/guard/listen/issues/111))
 2. Listen automatically follows ('dereferences') symbolic links ([#25](https://github.com/guard/listen/issues/25))
-3. Listen's [`ignore`](https://github.com/guard/listen#ignore--ignore) option does not *really* ignore directories for the purposes of this error- all directories are still watched by the native adapter, and events are only filtered *after* they are fired ([#274](https://github.com/guard/listen/issues/25))
+3. Listen's [`ignore`](https://github.com/guard/listen#ignore--ignore) option does not *really* ignore directories for the purposes of this error- all directories are still watched by the native adapter, and events are only filtered *after* they are fired ([#274](https://github.com/guard/listen/issues/274))
 
 For these reasons, the correct solution may be difficult to implement, for example if the error is triggered by a deeply-nested symlink in a watched directory that can't be changed.
 
