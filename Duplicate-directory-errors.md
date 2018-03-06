@@ -29,6 +29,16 @@ Unfortunately, this 'correct' solution is often constrained by several limitatio
 
 For these reasons, the correct solution may be difficult to implement, for example if the error is triggered by a deeply-nested symlink in a watched directory that can't be changed.
 
+## Case of a Guardfile
+The directories method will allow you to only watch interesting folders, consider it a good practice.
+```ruby
+guard :rspec, rspec_options do
+  # Avoid watching node_modules !
+  # It was causing some errors links to listen
+  directories %w(app config lib spec)
+  ...
+```
+
 ## Other ways to workaround the error
 
 If you're sure that your project's structure is not causing problems and you just want the error to go away, these workarounds might help:
